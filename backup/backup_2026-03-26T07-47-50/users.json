@@ -1,0 +1,50 @@
+[
+  {
+    "_id": "69c4e48775ed3950514827d1",
+    "id": "adm_001",
+    "username": "Admin",
+    "email": "admin@fufu.com",
+    "phone": "0900000001",
+    "password": "$2b$10$QJfcfyv0SSTAiSNWXkxoluHvDJ7dzNMYpwkgOQ98yPBKXFtIQCksC",
+    "address": {
+      "number": "1",
+      "street": "Nguyễn Huệ",
+      "city": "TP.HCM",
+      "country": "Việt Nam"
+    },
+    "avatar": "",
+    "__v": 0
+  },
+  {
+    "_id": "69c4e48775ed3950514827d2",
+    "id": "sel_001",
+    "username": "FuFu Store",
+    "email": "seller@fufu.com",
+    "phone": "0900000002",
+    "password": "$2b$10$Vs0003lmO19vJXyO0/o2oelzu03iV5eQbhlaicxlhX1c2WXptrrZi",
+    "address": {
+      "number": "12",
+      "street": "Lê Lợi",
+      "city": "TP.HCM",
+      "country": "Việt Nam"
+    },
+    "avatar": "",
+    "__v": 0
+  },
+  {
+    "_id": "69c4e48775ed3950514827d3",
+    "id": "cus_001",
+    "username": "Khách Hàng Demo",
+    "email": "customer@fufu.com",
+    "phone": "0900000003",
+    "password": "$2b$10$915p6W12NEz5z6VS85YOO.x1XxkEfdP6Hb9j8it4S7CTjnY8E8uua",
+    "address": {
+      "number": "45",
+      "street": "Trần Hưng Đạo",
+      "city": "Hà Nội",
+      "country": "Việt Nam"
+    },
+    "avatar": "",
+    "__v": 0
+  }
+]

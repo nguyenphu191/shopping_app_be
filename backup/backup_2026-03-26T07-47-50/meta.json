@@ -1,0 +1,13 @@
+{
+  "createdAt": "2026-03-26T07:47:50.173Z",
+  "mongoUri": "mongodb://localhost:27017/shopping_app",
+  "totalDocs": 13,
+  "collections": [
+    "users",
+    "products",
+    "orders",
+    "carts",
+    "reviews",
+    "counters"
+  ]
+}

@@ -1,0 +1,26 @@
+[
+  {
+    "_id": "69c4e48755e096fd469f49bc",
+    "name": "Admin",
+    "__v": 0,
+    "seq": 1
+  },
+  {
+    "_id": "69c4e48755e096fd469f49be",
+    "name": "Seller",
+    "__v": 0,
+    "seq": 1
+  },
+  {
+    "_id": "69c4e48755e096fd469f49c0",
+    "name": "Customer",
+    "__v": 0,
+    "seq": 1
+  },
+  {
+    "_id": "69c4e48755e096fd469f49c5",
+    "name": "Product",
+    "__v": 0,
+    "seq": 6
+  }
+]
