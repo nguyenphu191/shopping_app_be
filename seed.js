@@ -54,6 +54,7 @@ async function seedUsers() {
       password: await hash('Admin@123'),
       address: { number: '1', street: 'Nguyễn Huệ', city: 'TP.HCM', country: 'Việt Nam' },
       avatar: '',
+      balance: 0,
     },
     {
       id: 'sel_001',
@@ -63,6 +64,7 @@ async function seedUsers() {
       password: await hash('Seller@123'),
       address: { number: '12', street: 'Lê Lợi', city: 'TP.HCM', country: 'Việt Nam' },
       avatar: '',
+      balance: 0,
     },
     {
       id: 'cus_001',
@@ -72,6 +74,7 @@ async function seedUsers() {
       password: await hash('Customer@123'),
       address: { number: '45', street: 'Trần Hưng Đạo', city: 'Hà Nội', country: 'Việt Nam' },
       avatar: '',
+      balance: 5000000,
     },
   ];
 
@@ -231,15 +234,13 @@ async function main() {
     await seedProducts();
 
     console.log('\n✅  Seed hoàn tất!\n');
-    console.log('┌─────────────────────────────────────────────────┐');
-    console.log('│  Tài khoản mặc định                             │');
-    console.log('├──────────┬──────────────────────┬───────────────┤');
-    console.log('│ Vai trò  │ Email                │ Mật khẩu      │');
-    console.log('├──────────┼──────────────────────┼───────────────┤');
-    console.log('│ Admin    │ admin@fufu.com        │ Admin@123     │');
-    console.log('│ Seller   │ seller@fufu.com       │ Seller@123    │');
-    console.log('│ Customer │ customer@fufu.com     │ Customer@123  │');
-    console.log('└──────────┴──────────────────────┴───────────────┘\n');
+    console.log('┌──────────┬──────────────────────┬───────────────┬─────────────┐');
+    console.log('│ Vai trò  │ Email                │ Mật khẩu      │ Balance     │');
+    console.log('├──────────┼──────────────────────┼───────────────┼─────────────┤');
+    console.log('│ Admin    │ admin@fufu.com        │ Admin@123     │ 0 VND       │');
+    console.log('│ Seller   │ seller@fufu.com       │ Seller@123    │ 0 VND       │');
+    console.log('│ Customer │ customer@fufu.com     │ Customer@123  │ 5,000,000   │');
+    console.log('└──────────┴──────────────────────┴───────────────┴─────────────┘\n');
   } catch (err) {
     console.error('\n❌  Lỗi:', err.message);
     process.exit(1);
